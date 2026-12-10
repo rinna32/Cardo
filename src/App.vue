@@ -4,7 +4,7 @@
 <template>
   <main class="shell">
     <p class="eyebrow">Моя библиотека</p>
-    <h1 class="display">Карточки</h1>
+    <h1 class="display">Cardo</h1>
   </main>
 </template>
 
