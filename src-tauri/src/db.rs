@@ -46,7 +46,7 @@ fn validate_title(title: &str) -> Result<String> {
     Ok(title.to_string())
 }
 
-fn validate_card_fields(term: &str, translation: &str) -> Result<(String, String)> {
+pub(crate) fn validate_card_fields(term: &str, translation: &str) -> Result<(String, String)> {
     let term = term.trim();
     let translation = translation.trim();
     if term.is_empty() {
